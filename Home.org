@@ -1,0 +1,21 @@
+**Description**:- Today, ecommerce across the world (including India), is growing at a rapid pace. As more and more businesses are moving towards adapting E-commerce.
+During the project, I used latest technologies like Bootstrap, Java script, JQuery, Angular JS, spring MVC with Hibernate, Spring Security and continuous Integration of code developed using Maven scripts to build Responsive websites with light weight components & high Security. GitHub’s forking tools and code management features are absolutely ingrained in a programmer’s daily workflow.
+I implemented following functionality:
+• Attractive Web pages
+• Responsive web pages
+• Web pages with giving details of products
+• Web-pages with various views like “company-wise”, “Price-wise”, “Feature-wise”, “comparisons with similar products” etc.
+• Light-weight or Fast-download webpages
+• Security
+During the program, I developed an e-commerce webstore with the above functionalities for a specific product.
+
+I made lots of pages:--
+In front end i made jsp pages(login,logout,category,product,supplier,paymentconfirmed,billingaddress,shippingaddress etc),xml files(checkout.xml,dispatcher-servlet.xml,springsecurity-servlet.xml,web.xml).
+In back end i made model classes(category.java,supplier.java,product.java,cart.java,billingaddress.java,shippingaddress.java,order.java,paymentmethod.java),data access object classes(categoryDAO.java,supplierDAO.java,productDAO.java,cartDAO.java,orderDAO.java,paymentmethodDAO.java),data access object implementation classes(categoryDAOImpl.java,supplierDAOImpl.java,productDAOImpl.java,cartDAOImpl.java,orderDAOImpl.java,paymentmethodDAOImpl.java).controllers(categorycontroller.java,suppliercontroller.java,productcontroller.java,cartcontroller.java,billingaddresscontroller.java,shippingaddresscontroller.java,ordercontroller.java,paymentmethodcontroller.java).
+
+In this project various functionality are available.Validation fuctionality is also cover in this project.validation means it checks that userid and password is correct or not.If it is not matches then user can not do any thing.
+Ther are two types of roles--1.Admin
+                             2.Customer
+Customer can buy any product but not able to edit any product.But If admin is loggedin then can do functionality like edit products,edit suppliers,edit categories etc.This is done by security functionality. 
+
+
