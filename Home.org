@@ -6,12 +6,17 @@ During the project, I used latest technologies like Bootstrap, Java script, JQue
 #+END_QUOTE
 I implemented following functionality:
 
-+• Attractive Web pages
-+• Responsive web pages
-+• Web pages with giving details of products
-+• Web-pages with various views like “company-wise”, “Price-wise”, “Feature-wise”, “comparisons with similar products” etc.
-+• Light-weight or Fast-download webpages
-+• Security
+• Attractive Web pages
+
+• Responsive web pages
+
+• Web pages with giving details of products
+
+• Web-pages with various views like “company-wise”, “Price-wise”, “Feature-wise”, “comparisons with similar products” etc.
+
+• Light-weight or Fast-download webpages
+
+• Security
 During the program, I developed an e-commerce webstore with the above functionalities for a specific product.
 
 I made lots of pages:--
